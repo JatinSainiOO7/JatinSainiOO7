@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Jatin%20Saini&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Jatin Saini — Full-Stack Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9C8,28:00D6B2,52:8FE300,76:FFC400,100:FF6B00&height=190&section=header&text=Jatin%20Saini&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Jatin Saini — Full-Stack Software Engineer" />
 
 ### I turn complex workflows into clear, dependable software.
 
@@ -83,8 +83,8 @@ That means paying attention to validation, maintainable APIs, useful error handl
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JatinSainiOO7&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JatinSainiOO7&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=JatinSainiOO7&show_icons=true&hide_border=true&rank_icon=github&title_color=00D6C8&icon_color=8FE300&text_color=E6EDF3&bg_color=0D1117&border_color=FF9F1C" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JatinSainiOO7&layout=compact&hide_border=true&title_color=00D6C8&text_color=E6EDF3&bg_color=0D1117&border_color=FF9F1C" alt="Most used programming languages" />
 
 </div>
 
